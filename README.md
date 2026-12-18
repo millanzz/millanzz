@@ -23,7 +23,7 @@ Tenho interesse em desenvolvimento de software, engenharia de dados e inteligên
 
 **Linguagens de desenvolvimento e automação**
 
-<p>
+<p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" title="JavaScript" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="42" height="42" alt="Python" title="Python" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="42" height="42" alt="Dart" title="Dart" />
@@ -31,7 +31,7 @@ Tenho interesse em desenvolvimento de software, engenharia de dados e inteligên
 
 **Frameworks e tecnologias**
 
-<p>
+<p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="42" height="42" alt="React" title="React" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Node.js" title="Node.js" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="42" height="42" alt="Flutter" title="Flutter" />
@@ -42,7 +42,7 @@ Tenho interesse em desenvolvimento de software, engenharia de dados e inteligên
 
 **Bancos de dados**
 
-<p>
+<p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="42" height="42" alt="SQLite" title="SQLite" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="42" height="42" alt="MySQL" title="MySQL" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="42" height="42" alt="MongoDB" title="MongoDB" />
@@ -51,7 +51,7 @@ Tenho interesse em desenvolvimento de software, engenharia de dados e inteligên
 
 **Ferramentas e plataformas**
 
-<p>
+<p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="42" height="42" alt="Visual Studio Code" title="Visual Studio Code" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" width="42" height="42" alt="Android Studio" title="Android Studio" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" height="42" alt="Git" title="Git" />
@@ -77,7 +77,7 @@ Acredito na integração entre essas áreas como caminho para construir produtos
 
 ## 📫 Contato
 
-<p>
+<p align="center">
   <a href="https://www.linkedin.com/in/gustavo-millan-/" target="_blank">
     <img src="https://img.icons8.com/color/48/linkedin.png" width="42" height="42" alt="LinkedIn" title="LinkedIn" />
   </a>
