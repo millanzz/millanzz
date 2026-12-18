@@ -1,7 +1,5 @@
 # Olá! Eu sou Gustavo Millan 👋
 
-### Software Development • Data Analytics • Artificial Intelligence
-
 Sou Analista de Dados na Volkswagen Group Services e estudante de Análise e Desenvolvimento de Sistemas na USCS.
 
 Atuo conectando dados, tecnologia e necessidades de negócio, desenvolvendo soluções que ajudam a automatizar processos, centralizar informações e melhorar a tomada de decisões.
