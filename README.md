@@ -21,7 +21,10 @@ Tenho interesse em desenvolvimento de software, engenharia de dados e inteligên
 
 ## 🛠️ Tecnologias e ferramentas
 
-**Linguagens de desenvolvimento e automação**
+<blockquote>
+<p><strong>Linguagens de desenvolvimento e automação</strong></p>
+<hr>
+</blockquote>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" title="JavaScript" />
@@ -29,7 +32,10 @@ Tenho interesse em desenvolvimento de software, engenharia de dados e inteligên
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="42" height="42" alt="Dart" title="Dart" />
 </p>
 
-**Frameworks e tecnologias**
+<blockquote>
+<p><strong>Frameworks e tecnologias</strong></p>
+<hr>
+</blockquote>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="42" height="42" alt="React" title="React" />
@@ -40,7 +46,10 @@ Tenho interesse em desenvolvimento de software, engenharia de dados e inteligên
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="42" height="42" alt="Pandas" title="Pandas" />
 </p>
 
-**Bancos de dados**
+<blockquote>
+<p><strong>Bancos de dados</strong></p>
+<hr>
+</blockquote>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="42" height="42" alt="SQLite" title="SQLite" />
@@ -49,7 +58,10 @@ Tenho interesse em desenvolvimento de software, engenharia de dados e inteligên
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" title="PostgreSQL" />
 </p>
 
-**Ferramentas e plataformas**
+<blockquote>
+<p><strong>Ferramentas e plataformas</strong></p>
+<hr>
+</blockquote>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="42" height="42" alt="Visual Studio Code" title="Visual Studio Code" />
