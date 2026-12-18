@@ -22,8 +22,7 @@ Tenho interesse em desenvolvimento de software, engenharia de dados e inteligên
 ## 🛠️ Tecnologias e ferramentas
 
 <blockquote>
-<p><strong>Linguagens de desenvolvimento e automação</strong></p>
-<hr>
+<h3>Linguagens de desenvolvimento e automação</h3>
 </blockquote>
 
 <p align="center">
@@ -33,8 +32,7 @@ Tenho interesse em desenvolvimento de software, engenharia de dados e inteligên
 </p>
 
 <blockquote>
-<p><strong>Frameworks e tecnologias</strong></p>
-<hr>
+<h3>Frameworks e tecnologias</h3>
 </blockquote>
 
 <p align="center">
@@ -47,8 +45,7 @@ Tenho interesse em desenvolvimento de software, engenharia de dados e inteligên
 </p>
 
 <blockquote>
-<p><strong>Bancos de dados</strong></p>
-<hr>
+<h3>Bancos de dados</h3>
 </blockquote>
 
 <p align="center">
@@ -59,8 +56,7 @@ Tenho interesse em desenvolvimento de software, engenharia de dados e inteligên
 </p>
 
 <blockquote>
-<p><strong>Ferramentas e plataformas</strong></p>
-<hr>
+<h3>Ferramentas e plataformas</h3>
 </blockquote>
 
 <p align="center">
