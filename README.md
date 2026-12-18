@@ -57,11 +57,11 @@ Tenho interesse em desenvolvimento de software, engenharia de dados e inteligên
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="42" height="42" alt="Visual Studio Code" title="Visual Studio Code" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" width="42" height="42" alt="Android Studio" title="Android Studio" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" height="42" alt="Git" title="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="42" height="42" alt="GitHub" title="GitHub" />
-  <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="42" height="42" alt="Power BI" title="Power BI" />
+  <img src="https://cdn.simpleicons.org/github/FFFFFF" width="42" height="42" alt="GitHub" title="GitHub" />
+  <img src="https://img.icons8.com/color/48/power-bi.png" width="42" height="42" alt="Power BI" title="Power BI" />
   <img src="https://cdn.simpleicons.org/databricks/FF3621" width="42" height="42" alt="Databricks" title="Databricks" />
   <img src="https://cdn.simpleicons.org/dbeaver/382923" width="42" height="42" alt="DBeaver" title="DBeaver" />
-  <img src="https://cdn.simpleicons.org/openai/412991" width="42" height="42" alt="GPT / OpenAI" title="GPT / OpenAI" />
+  <img src="https://img.icons8.com/ios-filled/50/ffffff/chatgpt.png" width="42" height="42" alt="ChatGPT / OpenAI" title="ChatGPT / OpenAI" />
   <img src="https://cdn.simpleicons.org/claude/D97757" width="42" height="42" alt="Claude" title="Claude" />
 </p>
 
@@ -81,7 +81,7 @@ Acredito na integração entre essas áreas como caminho para construir produtos
 
 <p>
   <a href="https://www.linkedin.com/in/gustavo-millan-/" target="_blank">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="42" height="42" alt="LinkedIn" title="LinkedIn" />
+    <img src="https://img.icons8.com/color/48/linkedin.png" width="42" height="42" alt="LinkedIn" title="LinkedIn" />
   </a>
   &nbsp;&nbsp;
   <a href="mailto:gnm2602@gmail.com">
