@@ -95,6 +95,18 @@ Acredito na integração entre essas áreas como caminho para construir produtos
   </a>
 </p>
 
+## 💬 Citação
+
+> A consistência na programação de hoje constrói as oportunidades de amanhã.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/millanzz/millanzz/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/millanzz/millanzz/output/pacman-contribution-graph.svg">
+    <img alt="Animação do Pac-Man percorrendo o gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/millanzz/millanzz/output/pacman-contribution-graph.svg" width="100%">
+  </picture>
+</p>
+
 ---
 
 *Construindo, aprendendo e evoluindo um projeto de cada vez.* 🚀
